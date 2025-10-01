@@ -3,7 +3,7 @@ import random
 
 # I am establishing the suits and ranks, it's the same as normal Texas Hold'em
 suits = ["♠", "♥", "♦", "♣"]
-ranks = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K', 'A']
+ranks = ['2', '3', '4', '5', '6', '7', '8', '9', 'T', 'J', 'Q', 'K', 'A']
 
 class Deck:
     def __init__(self):
